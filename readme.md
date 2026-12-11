@@ -1,6 +1,6 @@
-# Toucan Toucan — Regex Forge
+# toucan toucan — regex forge
 
-A live regex workbench with 7 built-in presets (emails, urls, dates, ipv4…), match highlighting, group counting and flag toggles.
+a live regex workbench with 7 built-in presets (emails, urls, dates, ipv4…), match highlighting, group counting and flag toggles.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A live regex workbench with 7 built-in presets (emails, urls, dates, ipv4…), m
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/toucan-toucan/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/toucan-toucan/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A live regex workbench with 7 built-in presets (emails, urls, dates, ipv4…), m
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Live match highlighting in the input text
+- live match highlighting in the input text
 - 7 built-in pattern presets
-- Global/case-insensitive/multiline flags
-- Match and capture-group counting
-- Instant feedback on regex errors
-- English/German interface
+- global/case-insensitive/multiline flags
+- match and capture-group counting
+- instant feedback on regex errors
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/toucan-toucan.git
@@ -40,26 +40,26 @@ cd toucan-toucan
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Toucan Toucan — Regex Forge
+### toucan toucan — regex forge
 
-Eine Live-Regex-Werkbank mit 7 eingebauten Presets (E-Mails, URLs, Daten, IPv4…), Match-Highlighting, Gruppen-Zählung und Flag-Schaltern.
+eine live-regex-werkbank mit 7 eingebauten presets (e-mails, urls, daten, ipv4…), match-highlighting, gruppen-zählung und flag-schaltern.
 
-### Funktionen
+### funktionen
 
-- Live-Match-Highlighting im Eingabetext
-- 7 eingebaute Pattern-Presets
-- Flags für global, Groß-/Kleinschreibung, mehrzeilig
-- Zählung von Treffern und Capture-Gruppen
-- Sofortiges Feedback bei Regex-Fehlern
-- Englische/deutsche Oberfläche
+- live-match-highlighting im eingabetext
+- 7 eingebaute pattern-presets
+- flags für global, groß-/kleinschreibung, mehrzeilig
+- zählung von treffern und capture-gruppen
+- sofortiges feedback bei regex-fehlern
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/toucan-toucan.git
@@ -67,18 +67,14 @@ cd toucan-toucan
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
